@@ -1,0 +1,25 @@
+# ninja log v7
+70	1368	7832623464655812	CMakeFiles/ZephyrStreamTests.dir/src/message.cpp.obj	eb09a8ccfc65e7f5
+46	1726	7832623464410814	CMakeFiles/ZephyrStream.dir/src/message.cpp.obj	cbda681128c8c4aa
+19	2213	7832623464148486	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	7cb19b1b6348cae0
+75	2592	7832623464707944	CMakeFiles/ZephyrStreamTests.dir/src/partition.cpp.obj	34f918a595c7de66
+42	2971	7832623464367275	CMakeFiles/ZephyrStream.dir/src/producer.cpp.obj	fc7805a927ce649a
+51	3473	7832623464465433	CMakeFiles/ZephyrStream.dir/src/partition.cpp.obj	bd1756b30d62f570
+64	3794	7832623464592012	CMakeFiles/ZephyrStreamTests.dir/tests/test_main.cpp.obj	4d3d07e4c31fb369
+26	4162	7832623464208582	CMakeFiles/ZephyrStream.dir/src/main.cpp.obj	b774d3ed56177eb8
+30	4198	7832623464253084	CMakeFiles/ZephyrStream.dir/src/broker.cpp.obj	101b3e462b38f09
+36	5194	7832623464313058	CMakeFiles/ZephyrStream.dir/src/consumer.cpp.obj	bdcc1d2b7b391f8f
+2215	5308	7832623486097955	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	462770d581b49fc3
+1738	5325	7832623481332495	CMakeFiles/ZephyrStreamTests.dir/src/consumer.cpp.obj	46f5eba787a1345a
+1393	5550	7832623478201367	CMakeFiles/ZephyrStreamTests.dir/src/topic.cpp.obj	8930837b4724dc10
+14	5756	7832623464083338	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	9e2659b787ae80b8
+57	6178	7832623464537066	CMakeFiles/ZephyrStream.dir/src/topic.cpp.obj	16a66863f88ee0e7
+9	9213	7832623464042821	CMakeFiles/sqlite3.dir/third_party/sqlite/sqlite3.c.obj	9485e0b65b7fef27
+9215	9340	7832623556105161	libsqlite3.a	dab70ecb123bb6f2
+9340	9592	7832623557349362	ZephyrStream.exe	c2d3aa51b2effaa9
+4	9748	7832623463990559	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	13373f7a24efd564
+9749	9900	7832623561440533	lib/libgtest.a	826d84b0c3af4063
+9907	10000	7832623563031586	lib/libgtest_main.a	7d1b9d2a32b09e6e
+9900	10014	7832623562957587	lib/libgmock.a	257fc8f3c0482dac
+10015	10109	7832623564089774	lib/libgmock_main.a	9d59407999a09986
+10001	10307	7832623563952596	ZephyrStreamTests.exe	dbe63920af17f0ed
